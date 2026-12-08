@@ -1,0 +1,436 @@
+{
+  "experiments/cst/sample.sv": {
+    "tree": {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "end": 6,
+                  "start": 0,
+                  "tag": "module"
+                },
+                null,
+                {
+                  "end": 13,
+                  "start": 7,
+                  "tag": "sample",
+                  "text": "sample"
+                },
+                null,
+                null,
+                {
+                  "children": [
+                    {
+                      "end": 15,
+                      "start": 14,
+                      "tag": "("
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "end": 25,
+                              "start": 20,
+                              "tag": "input"
+                            },
+                            null,
+                            {
+                              "children": [
+                                null,
+                                {
+                                  "children": [
+                                    {
+                                      "end": 31,
+                                      "start": 26,
+                                      "tag": "logic"
+                                    },
+                                    null
+                                  ],
+                                  "tag": "kDataTypePrimitive"
+                                },
+                                null,
+                                {
+                                  "children": [
+                                    null
+                                  ],
+                                  "tag": "kPackedDimensions"
+                                }
+                              ],
+                              "tag": "kDataType"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "end": 35,
+                                  "start": 32,
+                                  "tag": "SymbolIdentifier",
+                                  "text": "clk"
+                                },
+                                null
+                              ],
+                              "tag": "kUnqualifiedId"
+                            },
+                            {
+                              "children": [
+                                null
+                              ],
+                              "tag": "kUnpackedDimensions"
+                            },
+                            null
+                          ],
+                          "tag": "kPortDeclaration"
+                        },
+                        {
+                          "end": 36,
+                          "start": 35,
+                          "tag": ","
+                        },
+                        {
+                          "children": [
+                            {
+                              "end": 46,
+                              "start": 41,
+                              "tag": "input"
+                            },
+                            null,
+                            {
+                              "children": [
+                                null,
+                                {
+                                  "children": [
+                                    {
+                                      "end": 52,
+                                      "start": 47,
+                                      "tag": "logic"
+                                    },
+                                    null
+                                  ],
+                                  "tag": "kDataTypePrimitive"
+                                },
+                                null,
+                                {
+                                  "children": [
+                                    null
+                                  ],
+                                  "tag": "kPackedDimensions"
+                                }
+                              ],
+                              "tag": "kDataType"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "end": 54,
+                                  "start": 53,
+                                  "tag": "SymbolIdentifier",
+                                  "text": "d"
+                                },
+                                null
+                              ],
+                              "tag": "kUnqualifiedId"
+                            },
+                            {
+                              "children": [
+                                null
+                              ],
+                              "tag": "kUnpackedDimensions"
+                            },
+                            null
+                          ],
+                          "tag": "kPortDeclaration"
+                        },
+                        {
+                          "end": 55,
+                          "start": 54,
+                          "tag": ","
+                        },
+                        {
+                          "children": [
+                            {
+                              "end": 66,
+                              "start": 60,
+                              "tag": "output"
+                            },
+                            null,
+                            {
+                              "children": [
+                                null,
+                                {
+                                  "children": [
+                                    {
+                                      "end": 72,
+                                      "start": 67,
+                                      "tag": "logic"
+                                    },
+                                    null
+                                  ],
+                                  "tag": "kDataTypePrimitive"
+                                },
+                                null,
+                                {
+                                  "children": [
+                                    null
+                                  ],
+                                  "tag": "kPackedDimensions"
+                                }
+                              ],
+                              "tag": "kDataType"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "end": 74,
+                                  "start": 73,
+                                  "tag": "SymbolIdentifier",
+                                  "text": "q"
+                                },
+                                null
+                              ],
+                              "tag": "kUnqualifiedId"
+                            },
+                            {
+                              "children": [
+                                null
+                              ],
+                              "tag": "kUnpackedDimensions"
+                            },
+                            null
+                          ],
+                          "tag": "kPortDeclaration"
+                        }
+                      ],
+                      "tag": "kPortDeclarationList"
+                    },
+                    {
+                      "end": 76,
+                      "start": 75,
+                      "tag": ")"
+                    }
+                  ],
+                  "tag": "kParenGroup"
+                },
+                null,
+                {
+                  "end": 77,
+                  "start": 76,
+                  "tag": ";"
+                }
+              ],
+              "tag": "kModuleHeader"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "end": 91,
+                      "start": 82,
+                      "tag": "always_ff"
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "end": 93,
+                              "start": 92,
+                              "tag": "@"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "end": 94,
+                                  "start": 93,
+                                  "tag": "("
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "children": [
+                                        {
+                                          "end": 101,
+                                          "start": 94,
+                                          "tag": "posedge"
+                                        },
+                                        {
+                                          "children": [
+                                            {
+                                              "children": [
+                                                {
+                                                  "children": [
+                                                    {
+                                                      "children": [
+                                                        {
+                                                          "children": [
+                                                            {
+                                                              "end": 105,
+                                                              "start": 102,
+                                                              "tag": "SymbolIdentifier",
+                                                              "text": "clk"
+                                                            },
+                                                            null
+                                                          ],
+                                                          "tag": "kUnqualifiedId"
+                                                        }
+                                                      ],
+                                                      "tag": "kLocalRoot"
+                                                    }
+                                                  ],
+                                                  "tag": "kReference"
+                                                }
+                                              ],
+                                              "tag": "kFunctionCall"
+                                            }
+                                          ],
+                                          "tag": "kExpression"
+                                        }
+                                      ],
+                                      "tag": "kEventExpression"
+                                    }
+                                  ],
+                                  "tag": "kEventExpressionList"
+                                },
+                                {
+                                  "end": 106,
+                                  "start": 105,
+                                  "tag": ")"
+                                }
+                              ],
+                              "tag": "kParenGroup"
+                            }
+                          ],
+                          "tag": "kEventControl"
+                        },
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "end": 112,
+                                  "start": 107,
+                                  "tag": "begin"
+                                },
+                                null
+                              ],
+                              "tag": "kBegin"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "children": [
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [
+                                            {
+                                              "children": [
+                                                {
+                                                  "children": [
+                                                    {
+                                                      "end": 122,
+                                                      "start": 121,
+                                                      "tag": "SymbolIdentifier",
+                                                      "text": "q"
+                                                    },
+                                                    null
+                                                  ],
+                                                  "tag": "kUnqualifiedId"
+                                                }
+                                              ],
+                                              "tag": "kLocalRoot"
+                                            }
+                                          ],
+                                          "tag": "kReference"
+                                        }
+                                      ],
+                                      "tag": "kLPValue"
+                                    },
+                                    {
+                                      "end": 125,
+                                      "start": 123,
+                                      "tag": "<="
+                                    },
+                                    null,
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [
+                                            {
+                                              "children": [
+                                                {
+                                                  "children": [
+                                                    {
+                                                      "children": [
+                                                        {
+                                                          "end": 127,
+                                                          "start": 126,
+                                                          "tag": "SymbolIdentifier",
+                                                          "text": "d"
+                                                        },
+                                                        null
+                                                      ],
+                                                      "tag": "kUnqualifiedId"
+                                                    }
+                                                  ],
+                                                  "tag": "kLocalRoot"
+                                                }
+                                              ],
+                                              "tag": "kReference"
+                                            }
+                                          ],
+                                          "tag": "kFunctionCall"
+                                        }
+                                      ],
+                                      "tag": "kExpression"
+                                    },
+                                    {
+                                      "end": 128,
+                                      "start": 127,
+                                      "tag": ";"
+                                    }
+                                  ],
+                                  "tag": "kNonblockingAssignmentStatement"
+                                }
+                              ],
+                              "tag": "kBlockItemStatementList"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "end": 136,
+                                  "start": 133,
+                                  "tag": "end"
+                                },
+                                null
+                              ],
+                              "tag": "kEnd"
+                            }
+                          ],
+                          "tag": "kSeqBlock"
+                        }
+                      ],
+                      "tag": "kProceduralTimingControlStatement"
+                    }
+                  ],
+                  "tag": "kAlwaysStatement"
+                }
+              ],
+              "tag": "kModuleItemList"
+            },
+            {
+              "end": 146,
+              "start": 137,
+              "tag": "endmodule"
+            },
+            null
+          ],
+          "tag": "kModuleDeclaration"
+        }
+      ],
+      "tag": "kDescriptionList"
+    }
+  }
+}

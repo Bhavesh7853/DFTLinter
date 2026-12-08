@@ -1,0 +1,94 @@
+Root node: kDescriptionList
+Total nodes: 78
+
+=== SYNTAX TREE ===
+kDescriptionList
+└── kModuleDeclaration
+    ├── kModuleHeader
+    │   ├── module
+    │   ├── sample
+    │   ├── kParenGroup
+    │   │   ├── (
+    │   │   ├── kPortDeclarationList
+    │   │   │   ├── kPortDeclaration
+    │   │   │   │   ├── input
+    │   │   │   │   ├── kDataType
+    │   │   │   │   │   ├── kDataTypePrimitive
+    │   │   │   │   │   │   └── logic
+    │   │   │   │   │   └── kPackedDimensions
+    │   │   │   │   ├── kUnqualifiedId
+    │   │   │   │   │   └── SymbolIdentifier
+    │   │   │   │   └── kUnpackedDimensions
+    │   │   │   ├── ,
+    │   │   │   ├── kPortDeclaration
+    │   │   │   │   ├── input
+    │   │   │   │   ├── kDataType
+    │   │   │   │   │   ├── kDataTypePrimitive
+    │   │   │   │   │   │   └── logic
+    │   │   │   │   │   └── kPackedDimensions
+    │   │   │   │   ├── kUnqualifiedId
+    │   │   │   │   │   └── SymbolIdentifier
+    │   │   │   │   └── kUnpackedDimensions
+    │   │   │   ├── ,
+    │   │   │   └── kPortDeclaration
+    │   │   │       ├── output
+    │   │   │       ├── kDataType
+    │   │   │       │   ├── kDataTypePrimitive
+    │   │   │       │   │   └── logic
+    │   │   │       │   └── kPackedDimensions
+    │   │   │       ├── kUnqualifiedId
+    │   │   │       │   └── SymbolIdentifier
+    │   │   │       └── kUnpackedDimensions
+    │   │   └── )
+    │   └── ;
+    ├── kModuleItemList
+    │   └── kAlwaysStatement
+    │       ├── always_ff
+    │       └── kProceduralTimingControlStatement
+    │           ├── kEventControl
+    │           │   ├── @
+    │           │   └── kParenGroup
+    │           │       ├── (
+    │           │       ├── kEventExpressionList
+    │           │       │   └── kEventExpression
+    │           │       │       ├── posedge
+    │           │       │       └── kExpression
+    │           │       │           └── kFunctionCall
+    │           │       │               └── kReference
+    │           │       │                   └── kLocalRoot
+    │           │       │                       └── kUnqualifiedId
+    │           │       │                           └── SymbolIdentifier
+    │           │       └── )
+    │           └── kSeqBlock
+    │               ├── kBegin
+    │               │   └── begin
+    │               ├── kBlockItemStatementList
+    │               │   └── kNonblockingAssignmentStatement
+    │               │       ├── kLPValue
+    │               │       │   └── kReference
+    │               │       │       └── kLocalRoot
+    │               │       │           └── kUnqualifiedId
+    │               │       │               └── SymbolIdentifier
+    │               │       ├── <=
+    │               │       ├── kExpression
+    │               │       │   └── kFunctionCall
+    │               │       │       └── kReference
+    │               │       │           └── kLocalRoot
+    │               │       │               └── kUnqualifiedId
+    │               │       │                   └── SymbolIdentifier
+    │               │       └── ;
+    │               └── kEnd
+    │                   └── end
+    └── endmodule
+
+=== IMPORTANT HARDWARE CONSTRUCTS ===
+kModuleDeclaration
+kPortDeclaration
+kPortDeclaration
+kPortDeclaration
+kAlwaysStatement
+kEventExpression
+kNonblockingAssignmentStatement
+
+=== CLOCK EDGE TOKENS ===
+Edge: posedge, Line: 6
