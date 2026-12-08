@@ -21,3 +21,9 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.swp
+
+# Local upstream reference experiments
+tests/baseline/
+
+# Generated execution logs
+*.log
